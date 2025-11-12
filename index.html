@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Tiniest — Tiny clothes, big love.</title>
+    <meta
+      name="description"
+      content="Organic baby clothing — gentle on skin, sustainable by design."
+    />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <link rel="icon" type="image/x-icon" href="./assets/favicon.ico" />
+  </head>
+
+  <body>
+    <header class="container header">
+      <div class="logo">
+        <img src="assets/image.png" alt="Tiniest Logo" class="logo-img" />
+        <h1>tiniest</h1>
+      </div>
+
+      <input type="checkbox" id="menu-toggle" class="menu-toggle" />
+      <label for="menu-toggle" class="menu-icon" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav class="menu">
+        <a href="#about">About</a>
+        <a href="#products">Products</a>
+        <a href="#contact">Contact</a>
+        <a href="#popup" class="join-btn">Join</a>
+      </nav>
+    </header>
+
+    <section id="hero" class="container hero">
+      <div class="hero-text">
+        <h2>Tiny clothes, big love.</h2>
+        <p>
+          Discover our collection of organic, skin-friendly baby essentials
+          designed for comfort and care.
+        </p>
+        <a href="#products" class="btn">Shop Now</a>
+      </div>
+      <div class="hero-image">
+        <img
+          src="assets/photo-1705439562060-8aaa46e5e913.jpeg"
+          alt="Happy baby in Tiniest clothes"
+        />
+        <p class="hero-slogan">Happy baby in tiniest clothes</p>
+      </div>
+    </section>
+
+    <section id="products" class="container">
+      <h2 class="center">Products</h2>
+      <div class="grid grid-3">
+        <div class="product">
+          <img
+            src="assets/photo-1604467794349-0b74285de7e7.jpeg"
+            alt="Baby bodysuit"
+          />
+          <h3>Soft Bodysuit</h3>
+          <p>Breathable and cozy for everyday comfort.</p>
+          <a href="#popup-bodysuit" class="btn small">View More</a>
+        </div>
+
+        <div class="product">
+          <img
+            src="assets/79b8b1587eb971fd9130a38172463d8f06925abc_original.jpeg"
+            alt="Baby hat"
+          />
+          <h3>Knitted Hat</h3>
+          <p>Keep tiny heads warm with our gentle cotton knit.</p>
+          <a href="#popup-hat" class="btn small">View More</a>
+        </div>
+
+        <div class="product">
+          <img
+            src="assets/photo-1642379831634-1eb6a4e2788d.jpeg"
+            alt="Baby blanket"
+          />
+          <h3>Dream Blanket</h3>
+          <p>Wrap your baby in pure softness and love.</p>
+          <a href="#popup-blanket" class="btn small">View More</a>
+        </div>
+
+        <div class="product">
+          <img
+            src="assets/photo-1622290291165-d341f1938b8a.jpeg"
+            alt="Baby romper"
+          />
+          <h3>Classic Romper</h3>
+          <p>Perfect for playtime with gentle organic cotton.</p>
+          <a href="#popup-romper" class="btn small">View More</a>
+        </div>
+
+        <div class="product">
+          <img src="assets/Untitled_2048_x_2048_px_12.webp" alt="Baby socks" />
+          <h3>Tiny Socks</h3>
+          <p>Keep tiny feet warm and comfortable all day long.</p>
+          <a href="#popup-socks" class="btn small">View More</a>
+        </div>
+
+        <div class="product">
+          <img
+            src="assets/a5caf5d76050399d00c179c1d03f3906aa342901_original.jpeg"
+            alt="Baby bib"
+          />
+          <h3>Soft Bib</h3>
+          <p>Easy to wash, gentle on your baby's delicate skin.</p>
+          <a href="#popup-bib" class="btn small">View More</a>
+        </div>
+      </div>
+    </section>
+
+    <div id="popup-bodysuit" class="popup-overlay">
+      <div class="popup-content">
+        <a href="#products" class="close">&times;</a>
+        <img
+          src="assets/photo-1604467794349-0b74285de7e7.jpeg"
+          alt="Soft Bodysuit"
+          class="popup-img"
+        />
+        <h3>Soft Bodysuit</h3>
+        <p>Breathable and cozy for everyday comfort.</p>
+      </div>
+    </div>
+
+    <div id="popup-hat" class="popup-overlay">
+      <div class="popup-content">
+        <a href="#products" class="close">&times;</a>
+        <img
+          src="assets/79b8b1587eb971fd9130a38172463d8f06925abc_original.jpeg"
+          alt="Knitted Hat"
+          class="popup-img"
+        />
+        <h3>Knitted Hat</h3>
+        <p>Keep tiny heads warm with our gentle cotton knit.</p>
+      </div>
+    </div>
+
+    <div id="popup-blanket" class="popup-overlay">
+      <div class="popup-content">
+        <a href="#products" class="close">&times;</a>
+        <img
+          src="assets/photo-1642379831634-1eb6a4e2788d.jpeg"
+          alt="Dream Blanket"
+          class="popup-img"
+        />
+        <h3>Dream Blanket</h3>
+        <p>Wrap your baby in pure softness and love.</p>
+      </div>
+    </div>
+
+    <div id="popup-romper" class="popup-overlay">
+      <div class="popup-content">
+        <a href="#products" class="close">&times;</a>
+        <img
+          src="assets/photo-1622290291165-d341f1938b8a.jpeg"
+          alt="Classic Romper"
+          class="popup-img"
+        />
+        <h3>Classic Romper</h3>
+        <p>Perfect for playtime with gentle organic cotton.</p>
+      </div>
+    </div>
+
+    <div id="popup-socks" class="popup-overlay">
+      <div class="popup-content">
+        <a href="#products" class="close">&times;</a>
+        <img
+          src="assets/Untitled_2048_x_2048_px_12.webp"
+          alt="Tiny Socks"
+          class="popup-img"
+        />
+        <h3>Tiny Socks</h3>
+        <p>Keep tiny feet warm and comfortable all day long.</p>
+      </div>
+    </div>
+
+    <div id="popup-bib" class="popup-overlay">
+      <div class="popup-content">
+        <a href="#products" class="close">&times;</a>
+        <img
+          src="assets/a5caf5d76050399d00c179c1d03f3906aa342901_original.jpeg"
+          alt="Soft Bib"
+          class="popup-img"
+        />
+        <h3>Soft Bib</h3>
+        <p>Easy to wash, gentle on your baby's delicate skin.</p>
+      </div>
+    </div>
+
+    <section id="join" class="container join">
+      <h2>Join our Tiny Family</h2>
+      <p>Stay updated with new drops and exclusive offers.</p>
+      <a href="#popup" class="join-btn">Join Now</a>
+    </section>
+
+    <div id="popup" class="popup-overlay">
+      <div class="popup-content">
+        <a href="#" class="close">&times;</a>
+        <h3>Join Our Tiny Family</h3>
+        <p>
+          Sign up to receive updates and special offers directly to your inbox.
+        </p>
+        <form class="form">
+          <input type="text" name="name" placeholder="Full Name" required />
+          <input
+            type="email"
+            name="email"
+            placeholder="Email Address"
+            required
+          />
+          <button type="submit" class="btn">Subscribe</button>
+        </form>
+      </div>
+    </div>
+
+    <section id="about" class="container about">
+      <h2>About Us</h2>
+      <p>
+        At <strong>Tiniest</strong>, we believe that comfort and care start from
+        the very first touch. Our baby clothing is made with certified organic
+        fabrics that are gentle on delicate skin and crafted with love for both
+        babies and the planet.
+      </p>
+    </section>
+
+    <section id="contact" class="container contact">
+      <h2>Contact</h2>
+      <p>
+        We'd love to hear from you! Reach out for questions or collaborations.
+      </p>
+      <p>Email: <a href="mailto:info@tiniest.com">info@tiniest.com</a></p>
+    </section>
+
+    <footer class="container footer">
+      <p>© 2025 Tiniest. All rights reserved.</p>
+    </footer>
+  </body>
+</html>
